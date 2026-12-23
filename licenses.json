@@ -1,0 +1,14 @@
+{
+  "program": "mojehrgdmg11",
+  "updatedAt": "2026-12-23T14:33:16.895Z",
+  "activated": [],
+  "devices": {
+    "SCH-609B-8B50": {
+      "status": "extend",
+      "days": 5,
+      "extendId": "ext_1798036397502",
+      "note": "عميل الموجه الرقمي",
+      "updatedAt": "2026-12-23T14:33:16.895Z"
+    }
+  }
+}
